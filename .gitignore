@@ -1,0 +1,13 @@
+# ---- 空壳目录 ----
+extquad/
+
+# ---- 依赖 / 构建产物 ----
+node_modules/
+dist/
+
+# ---- 系统 / IDE ----
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.polaris/
